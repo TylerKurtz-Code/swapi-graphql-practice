@@ -1,0 +1,26 @@
+
+# Task 12: Retrieve a full profile of Luke Skywalker
+
+{
+  person(id: "cGVvcGxlOjE=") {
+    name
+    birthYear
+    eyeColor
+    hairColor
+    height
+    mass
+    gender
+    homeworld {
+      name
+    }
+    filmConnection {
+      films {
+        title
+      }
+    }
+    starships {
+      name
+      model
+    }
+  }
+}

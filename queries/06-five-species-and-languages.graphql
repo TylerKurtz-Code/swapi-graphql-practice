@@ -1,0 +1,11 @@
+
+# Task 6: Retrieve the names and languages of 5 species
+
+{
+  allSpecies(first: 5) {
+    species {
+      name
+      language
+    }
+  }
+}

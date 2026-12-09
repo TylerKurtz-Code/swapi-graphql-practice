@@ -1,0 +1,15 @@
+
+# Task 10: Find characters appearing in multiple films
+
+{
+  allPeople {
+    people {
+      name
+      filmConnection {
+        films {
+          title
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+
+# Task 8: Retrieve the names and costs of 3 vehicles
+
+{
+  allVehicles(first: 3) {
+    vehicles {
+      name
+      costInCredits
+    }
+  }
+}

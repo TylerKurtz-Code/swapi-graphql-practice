@@ -1,0 +1,11 @@
+
+# Task 4: Retrieve the names and models of 3 starships
+
+{
+  allStarships(first: 3) {
+    starships {
+      name
+      model
+    }
+  }
+}

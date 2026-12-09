@@ -1,0 +1,10 @@
+
+# Task 1: Retrieve the titles of all Star Wars films
+
+{
+  allFilms {
+    films {
+      title
+    }
+  }
+}

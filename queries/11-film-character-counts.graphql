@@ -1,0 +1,13 @@
+
+# Task 11: Get the number of characters in each film
+
+{
+  allFilms {
+    films {
+      title
+      characterConnection {
+        totalCount
+      }
+    }
+  }
+}

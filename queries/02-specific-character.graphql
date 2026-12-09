@@ -1,0 +1,9 @@
+
+# Task 2: Get a character by their unique ID
+# Example: Luke Skywalker
+
+{
+  person(id: "cGVvcGxlOjE=") {
+    name
+  }
+}

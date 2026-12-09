@@ -1,0 +1,14 @@
+
+# Task 13: First 5 characters and their homeworld populations
+
+{
+  allPeople(first: 5) {
+    people {
+      name
+      homeworld {
+        name
+        population
+      }
+    }
+  }
+}

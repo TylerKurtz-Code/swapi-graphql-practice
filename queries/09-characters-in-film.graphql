@@ -1,0 +1,13 @@
+
+# Task 9: Retrieve all characters appearing in A New Hope
+
+{
+  film(id: "ZmlsbXM6MQ==") {
+    title
+    characterConnection {
+      characters {
+        name
+      }
+    }
+  }
+}

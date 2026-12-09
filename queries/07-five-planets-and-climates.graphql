@@ -1,0 +1,11 @@
+
+# Task 7: Retrieve the names and climates of 5 planets
+
+{
+  allPlanets(first: 5) {
+    planets {
+      name
+      climates
+    }
+  }
+}

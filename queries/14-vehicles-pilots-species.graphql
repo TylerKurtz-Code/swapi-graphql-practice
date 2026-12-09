@@ -1,0 +1,16 @@
+
+# Task 14: First 3 vehicles, their pilots, and pilot species
+
+{
+  allVehicles(first: 3) {
+    vehicles {
+      name
+      pilots {
+        name
+        species {
+          name
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+
+# Task 5: Get the first 5 characters and the starships they piloted
+
+{
+  allPeople(first: 5) {
+    people {
+      name
+      starships {
+        name
+      }
+    }
+  }
+}

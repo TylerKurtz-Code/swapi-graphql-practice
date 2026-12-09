@@ -1,0 +1,10 @@
+
+# Task 3: Retrieve the names of the first 5 planets
+
+{
+  allPlanets(first: 5) {
+    planets {
+      name
+    }
+  }
+}
